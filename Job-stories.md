@@ -25,6 +25,7 @@ When I am looking for a model with brown hair and green eyes, I want to be able 
 * Sign up page 
 * Login page when the user has a account
 * User profile pages
+* Update your profile
 * Overview of profiles with filtered results
 * Messenger
 * Responsive webdesign

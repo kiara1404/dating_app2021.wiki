@@ -11,4 +11,4 @@ _When ... I want to... So I can..._
 #### From the photographer's point of view
 When I have a concept for a photoshoot that I want to do, I easily want to find a model who will be suitable for this project so that we can help each other boost our portfolio's. 
 
-When I am looking for a model that lives close to me, I want to find somebody that lives nearby me, so I can still do a photoshoot even though another model just cancelled last minute. 
+When I am looking for a model that's available within one hour, I want to find somebody that lives nearby me, so I can still do a photoshoot even though another model just cancelled last minute. 

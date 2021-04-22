@@ -16,5 +16,7 @@ When I am looking for a model  with brown hair and green eyes, I want to be able
 When I am looking for a model  with tattoos, I want to be able to filter through different profiles from models with tattoos, so I can find someone who will be best suitable for my project.
 
 #### From the model's point of view
+When I am signing up, I want to fill out my preferences so I won't have any requests for photoshoots I am not comfortable doing.
+
 When I need new headshots for my portfolio, I want to find photographers who have a preference for beauty photoshoots, so I can look at their profiles and compare their work.
 

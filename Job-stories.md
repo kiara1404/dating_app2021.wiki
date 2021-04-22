@@ -7,6 +7,8 @@ _When ... I want to... So I can..._
 When I have a concept for a photoshoot that I want to do, I easily want to find a model who will be suitable for this project so that we can help each other boost our portfolio's. 
 
 ##### Specified within the application
+When I am just starting to boost my portfolio as a photographer, I want to create an account that will portray me as a hobby photographer, so I can find models that will be suited for my photoshoot ideas.
+
 When I am looking for a model  with brown hair and green eyes, I want to be able to be notified when someone compatible to my request is found so I can send them a message. 
 
 When I am looking for a model  with tattoos, I want to be able to filter through different profiles from models with tattoos, so I can find someone who will be best suitable for my project.
@@ -16,16 +18,14 @@ When I am signing up, I want to fill out my preferences so I won't have any requ
 
 When I need new headshots for my portfolio, I want to find photographers who have a preference for beauty photoshoots, so I can look at their profiles and compare their work.
 
-I had to pick one job story and I chose this one: 
-
-`
-When I am looking for a model with brown hair and green eyes, I want to be able to be notified when someone compatible to my request is found so I can send them a message.`
+I had to pick one job story and I chose this one:     
+When I am just starting to boost my portfolio as a photographer, I want to create an account that will portray me as a hobby photographer, so I can find models that will be suited for my photoshoot ideas.
 
 ### User requirements list
 * Sign up page 
-* Login page when the user has a account
+* Login page for when the user has a account
 * User profile pages
 * Update your profile
 * Overview of profiles with filtered results
-* Messenger
-* Responsive webdesign
+* Messenger function
+

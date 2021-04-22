@@ -21,3 +21,10 @@ I had to pick one job story and I chose this one:
 `
 When I am looking for a model with brown hair and green eyes, I want to be able to be notified when someone compatible to my request is found so I can send them a message.`
 
+### User requirements list
+* Sign up page 
+* Login page when the user has a account
+* User profile pages
+* Overview of profiles with filtered results
+* Messenger
+* Responsive webdesign

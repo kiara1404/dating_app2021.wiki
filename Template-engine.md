@@ -37,30 +37,5 @@ There are quite some different templating engines. The ones we learned about dur
 I chose to use EJS based on some research between Handelebars and EJS. I thought EJS felt a little more familiar to me because you also use the angle brackets, just like HTML. 
 When using a template engine within JavaScript it's crucial that you make a 'view' folder. In this folder you put all your templating files.
 
-Here is some code from my application:  
-This example is for a detail page of people from my database, their profiles. 
-`
-    <%- include('header'); -%>
 
-
-    <h2 class="gf_heading">Welcome to <%= data.name %>'s profile! </h2>
-    <article class="gf_wrapper">
-        <ul class="gf_person">
-            <li>
-                <h3 class="gf_person_name"><%= data.name %></h3>
-            </li>
-            <li>
-                <p class="gf_person_age"><%= data.age %></p>
-            </li>
-            <li>
-                <p class="gf_person_place"><%= data.place %></p>
-            </li>
-            <li>
-                <img src="img/man.jpeg" alt="" class="gf_person_img"></li>
-            <li>
-                <p class="gf_person_bio"><%= data.bio %></p>
-            </li>
-        </ul>
-        
-
-    </article>
+    

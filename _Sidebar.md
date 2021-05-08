@@ -6,4 +6,4 @@
 ### Frontend research
 [Progressive Enhancement](https://github.com/kiara1404/dating_app2021/wiki/Progressive-Enhancement)   
 [Scope](https://github.com/kiara1404/dating_app2021/wiki/Scope)     
-[Hoist]()       
+[Hoisting](https://github.com/kiara1404/dating_app2021/wiki/Hoisting)       

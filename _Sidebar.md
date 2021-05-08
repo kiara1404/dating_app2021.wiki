@@ -1,9 +1,23 @@
 ### Concept
-[Job stories](https://github.com/kiara1404/dating_app2021/wiki/Job-stories)     
-[Wireframes](https://github.com/kiara1404/dating_app2021/wiki/Wireframes)     
+[Ideas & Concept]()    
+[Job Stories](https://github.com/kiara1404/dating_app2021/wiki/Job-stories)  
+[Requirements]()     
+[Interface](https://github.com/kiara1404/dating_app2021/wiki/Wireframes)    
+[Design & Styling]()         
    
-   
-### Frontend research
+### Configuration
+[Version control]()    
+[Text editors]()    
+[Command Line]()    
+[Coding standards]()    
+[Linters]() 
+[Deployment]()       
+
+### Server-side  
+[Template engine]()    
+[Database structure]()    
+
+### JavaScript concepts
 [Progressive Enhancement](https://github.com/kiara1404/dating_app2021/wiki/Progressive-Enhancement)   
 [Scope](https://github.com/kiara1404/dating_app2021/wiki/Scope)    
 [Context](https://github.com/kiara1404/dating_app2021/wiki/Context)     

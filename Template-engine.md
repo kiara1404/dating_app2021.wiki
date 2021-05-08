@@ -1,11 +1,11 @@
 
-**What is templating?**  
+### What is templating?
 I find it very hard to explain what a template engine does in English so I cited the explanation from the backend presentation:
 > "A template engine enables you to use static template files in your application. The template engine replaces variables in a template file with actual values, and transforms the template into an HTML file sent to the client." 
 
 There are quite some different templating engines. The ones we learned about during the lectures were EJS and Handlebars but I also know that you can use a templating engine with Wordpress and they use PHP as a script language.
 
-**What templating engine do I use**
+### What templating engine do I use
 
 I chose to use EJS based on some research between Handelebars and EJS. I thought EJS felt a little more familiar to me because you also use the angle brackets, just like HTML. 
 When using a template engine within JavaScript it's crucial that you make a 'view' folder. In this folder you put all your templating files.

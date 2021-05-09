@@ -18,6 +18,8 @@ For the last step, you'll want to add some extras to the cake, like candles. Thi
 
 The styling and extra functionalities will help improve the user experience of your application but because you built it using Progressive Enhancement, the main content will be available for almost all users on the web. 
 
+### How do I implement PE in my project?
+...
 
 ### Sources
 

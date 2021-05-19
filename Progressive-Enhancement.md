@@ -18,8 +18,12 @@ For the last step, you'll want to add some extras to the cake, like candles. Thi
 
 The styling and extra functionalities will help improve the user experience of your application but because you built it using Progressive Enhancement, the main content will be available for almost all users on the web. 
 
-### How do I implement PE in my project?
-...
+### How do I implement PE in my project?      
+As you can see below, when the CSS is disabled, my landingspage doesn't look appealing at all. But it's accessible! It's just a basic webpage. The logo looks gone because it's white and not visible.     
+![](https://github.com/kiara1404/dating_app2021/blob/main/Images/Wiki%20images/tf-only-html.png?raw=true)   
+
+The moment you implement the CSS, the webpage looks as it's suppossed to be.      
+![](https://github.com/kiara1404/dating_app2021/blob/main/Images/Wiki%20images/landingspage-tfp.png)
 
 ### Sources
 

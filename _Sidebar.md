@@ -5,7 +5,8 @@
 * [Requirements](https://github.com/kiara1404/dating_app2021/wiki/Requirements)         
 * [Interface](https://github.com/kiara1404/dating_app2021/wiki/Wireframes)    
 * [Codeplan](https://github.com/kiara1404/dating_app2021/wiki/Codeplan)    
-* [Design & Styling](https://github.com/kiara1404/dating_app2021/wiki/Design-&-Styling)         
+* [Design & Styling](https://github.com/kiara1404/dating_app2021/wiki/Design-&-Styling)   
+* [Static website](https://kiara1404.github.io/dating_app2021/static/index.html)    
    
 ### Configuration
 * [Version control]()    

@@ -18,6 +18,6 @@ _When ... I want to... So I can..._
 
 * When I need new headshots for my portfolio, I want to find photographers who have a preference for beauty photoshoots, so I can look at their profiles and compare their work.
 
-### I had to pick one job story and I chose this one:     
+#### Chosen Job Story:     
 * When I am just starting to boost my portfolio as a photographer, I want to create an account that will portray me as a hobby photographer, so I can find models that will be suited for my photoshoot ideas.
 

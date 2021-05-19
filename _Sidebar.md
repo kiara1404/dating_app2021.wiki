@@ -4,7 +4,7 @@
 [Job Stories](https://github.com/kiara1404/dating_app2021/wiki/Job-stories)  
 [Requirements](https://github.com/kiara1404/dating_app2021/wiki/Requirements)     
 [Codeplan](https://github.com/kiara1404/dating_app2021/wiki/Codeplan)     
-[Interface](https://github.com/kiara1404/dating_app2021/wiki/Wireframes)    
+[Interface]()    
 [Design & Styling]()         
    
 ### Configuration

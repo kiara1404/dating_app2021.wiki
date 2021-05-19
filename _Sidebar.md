@@ -13,7 +13,7 @@
 * [Text editors](https://github.com/kiara1404/dating_app2021/wiki/Code-editors)    
 * [Command Line]()    
 * [Coding standards]()    
-* [Linters]()    
+* [Formatters & Linters](https://github.com/kiara1404/dating_app2021/wiki/Formatters-&-Linters)    
 * [Deployment]()       
 
 ### Server-side  

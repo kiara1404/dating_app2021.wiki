@@ -63,6 +63,7 @@ Again, this app is all about appearance and you immediately see what the other p
 
 As you can see share these websites some similarities. All three have a large image with people smiling and text over the image. When you see these type of landingspages, it's really easy to spot the call to action. They want you to sign up to their website so you can be as happy as the person in the photo. 
 
+
 ### Sources
 (Z.d.). [Screenshot Landingspage]. Geraadpleegd op 25 april 2021 van https://tinder.com/nl    
    

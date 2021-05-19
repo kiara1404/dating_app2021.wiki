@@ -13,5 +13,5 @@ When using a template engine within JavaScript it's crucial that you make a 'vie
 
     
 **Sources**    
-EJS: Docs. (z.d.). Geraadpleegd op 27 mei 2020, van https://ejs.co/#docs    
-Tate, D. (2018, 13 maart). JavaScript Templating What is Templating? Geraadpleegd op 4 juni 2020, van https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b
+EJS: Docs. (z.d.). Geraadpleegd op 19 mei 2021, van https://ejs.co/#docs    
+Tate, D. (2018, 13 maart). JavaScript Templating What is Templating? Geraadpleegd op 19 mei 2021, van https://medium.com/@BuildMySite1/javascript-templating-what-is-templating-7ff49d97db6b

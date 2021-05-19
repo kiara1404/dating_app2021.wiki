@@ -27,4 +27,5 @@ D. J., Software Development Consultant. (2020, 11 december). How Git Works. Gera
 
 (Z.d.). [Git branches]. Geraadpleegd van https://res.cloudinary.com/practicaldev/image/fetch/s--AC55XP6l--/c_imagga_scale,f_auto,fl_progressive,h_900,q_auto,w_1600/https://i.imgur.com/gljXly0.png
 
+GitHub. (2016, 19 december). What is GitHub? [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=w3jLJU7DT5E&t=121s
 

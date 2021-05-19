@@ -20,8 +20,9 @@ Another feauture I really liked was the 'Live preview'. This made seeing the cha
 * Code highlighting
 * Autocomplete
 * Can install plug-ins to make the experience easier
+* Visible file tree. You can drag and drop files
 
-At the start of this project I was adviced to move away from Brackets so I installed Visual Studio Code. This was very easy to learn and I really liked I can choose a theme and adjust it to my liking.  
+At the start of this project I was advised to move away from Brackets so I installed Visual Studio Code. This was very easy to learn and I really liked I can choose a theme and adjust it to my liking.  
 I am still learning how to use all the different types of features of this editor. The one thing I really missed moving away from Brackets was the 'Live preview' feature but I made it work.
 
 

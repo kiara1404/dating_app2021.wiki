@@ -13,19 +13,21 @@ Variables have a certain kind of accessibility. There's three different kind of 
 #### **Global scope**
 Global scope is when you can access variables anytime within your code. They are declared outside of functions.
     
-
-      `const globalScope = 'Hola';`
-      `console.log(globalScope); // 'Hola'`
+```js 
+       const globalScope = 'Hola';
+      console.log(globalScope); // 'Hola'
+```
 
 The variable message can be used anytime in your code and you will see 'Hello' in your console because it's defined outside of a function.
 
 #### **Local scope**
 Local scope is when a variable is defined within a function. These variables will not always be accessible. 
-
-          `if (true) {`
-          `const localScope = 'Hola';`
-          `}`
-          `console.log(localScope); // ReferenceError: message is not defined `
+```js 
+          if (true) {
+          const localScope = 'Hola';
+          }
+         `console.log(localScope); // ReferenceError: message is not defined 
+```
 
 As you can see in the example the variable is defined within the function but it's called outside of the function. This will give an error message because the variable only 'exists' within the function. If you'd place `console.log(localScope` within the if statement, you'd see the variable in your console.  
 

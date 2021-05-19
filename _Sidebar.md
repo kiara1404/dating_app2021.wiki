@@ -9,7 +9,7 @@
 * [Static website](https://kiara1404.github.io/dating_app2021/static/index.html)    
    
 ### Configuration
-* [Version control]()    
+* [Version control](https://github.com/kiara1404/dating_app2021/wiki/Version-Control)    
 * [Text editors](https://github.com/kiara1404/dating_app2021/wiki/Code-editors)    
 * [Command Line]()    
 * [Coding standards]()    

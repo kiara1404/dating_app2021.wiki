@@ -7,7 +7,8 @@ Eventually I found some great green colours that really compliment each other.
 ![](https://github.com/kiara1404/dating_app2021/blob/main/Images/Wiki%20images/logos.png?raw=true)
 
 ### Buttons
-**Primary**     
+**Primary**  
+In my [benchmark research](https://github.com/kiara1404/dating_app2021/wiki/Benchmark-research) I mentioned that I looked at Tinder's landingspage. They had a gradient in their primary buttons. I really liked how this looked, so I decided to do this too.
 ![primary button style](https://github.com/kiara1404/dating_app2021/blob/main/Images/Wiki%20images/btn-primary.png?raw=true)     
 **Secondary**     
 ![secondary button style](https://github.com/kiara1404/dating_app2021/blob/main/Images/Wiki%20images/btn-secondary.png?raw=true)     

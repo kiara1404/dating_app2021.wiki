@@ -10,3 +10,8 @@ Linters are used for catching errors and bugs within your code and reduces your 
 
 #### Well known Linter:
 * ESLint
+
+### Sources
+What is the difference between Code Linters and Formatters. (z.d.). Geraadpleegd op 19 mei 2021, van https://taiyr.me/what-is-the-difference-between-code-linters-and-formatters/    
+
+Project Tech 2021 Lab 3 (z.d) Geraadpleegd op 19 mei 2021 van https://github.com/cmda-bt/pt-course-20-21/blob/main/slides/pt_20-21_lab-3.pdf

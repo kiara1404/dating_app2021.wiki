@@ -5,7 +5,7 @@
 [Requirements](https://github.com/kiara1404/dating_app2021/wiki/Requirements)     
 [Codeplan](https://github.com/kiara1404/dating_app2021/wiki/Codeplan)     
 [Interface]()    
-[Design & Styling]()         
+[Design & Styling](https://github.com/kiara1404/dating_app2021/wiki/Design-&-Styling)         
    
 ### Configuration
 [Version control]()    

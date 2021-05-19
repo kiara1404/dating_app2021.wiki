@@ -4,9 +4,14 @@ Eventually I found some great green colours that really compliment each other.
 ![colour scheme](https://github.com/kiara1404/dating_app2021/blob/main/Images/Wiki%20images/colour-scheme.png?raw=true)
 
 ### Logos
-### Fonts
+![](https://github.com/kiara1404/dating_app2021/blob/main/Images/Wiki%20images/logos.png?raw=true)
+
 ### Buttons
-#### Primary
-![primary button style](https://github.com/kiara1404/dating_app2021/blob/main/Images/Wiki%20images/btn-primary.png?raw=true)
-#### Secondary
-![secondary button style](https://github.com/kiara1404/dating_app2021/blob/main/Images/Wiki%20images/btn-secondary.png?raw=true)
+**Primary**     
+![primary button style](https://github.com/kiara1404/dating_app2021/blob/main/Images/Wiki%20images/btn-primary.png?raw=true)     
+**Secondary**     
+![secondary button style](https://github.com/kiara1404/dating_app2021/blob/main/Images/Wiki%20images/btn-secondary.png?raw=true)     
+
+### Fonts
+I downloaded 'Raleway' from Google Fonts. I think this is a really elegant font. I did style it with some `font-spacing`. I put a screenshot below, then you can see for yourself:
+![](https://github.com/kiara1404/dating_app2021/blob/main/Images/Wiki%20images/landingspage-tfp.png?raw=true)

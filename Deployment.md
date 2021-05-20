@@ -15,3 +15,8 @@ There are a couple different hosting services that I want to compare:
 * You have to pay to deploy
 
 My application is still a work in progress but it's live at : https://fast-peak-37231.herokuapp.com/
+
+### Sources
+I had issues with deployment and these threads helped met figure it out    
+https://stackoverflow.com/questions/40231329/heroku-node-js-app-crashing    
+https://stackoverflow.com/questions/43728830/heroku-process-exited-with-status-137-node-js-app

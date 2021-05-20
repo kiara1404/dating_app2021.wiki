@@ -13,3 +13,5 @@ There are a couple different hosting services that I want to compare:
 
 ### Digital Ocean
 * You have to pay to deploy
+
+My application is still a work in progress but it's live at : https://fast-peak-37231.herokuapp.com/

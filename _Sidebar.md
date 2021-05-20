@@ -14,7 +14,7 @@
 * [Command Line](https://github.com/kiara1404/dating_app2021/wiki/Command-Line)    
 * Coding standards  
 * [Formatters & Linters](https://github.com/kiara1404/dating_app2021/wiki/Formatters-&-Linters)    
-* [Deployment]()       
+* [Deployment](https://github.com/kiara1404/dating_app2021/wiki/Deployment)       
 
 ### Server-side  
 * [Template engine](https://github.com/kiara1404/dating_app2021/wiki/Template-engine)    

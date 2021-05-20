@@ -1,1 +1,8 @@
-...
+When you are writing code for a project, eventually it will be time to go live. All my previous years, I was just working with HTML, CSS and client side JavaScript, so there were tons of free options to host my projects, just like like GitHub Pages.     
+This time, I am working with nodeJS and hosting this application is a bit more difficult and a lot more different. I need to find an online hosting enviroment that work with nodeJS projects.
+
+There are a couple different hosting services that I want to compare:
+* Heroku
+* Digital Ocean
+* Glitch
+

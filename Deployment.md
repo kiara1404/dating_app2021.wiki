@@ -4,5 +4,12 @@ This time, I am working with nodeJS and hosting this application is a bit more d
 There are a couple different hosting services that I want to compare:
 * Heroku
 * Digital Ocean
-* Glitch
 
+### Heroku
+* Easy to deploy
+* Easy to learn
+* Free option
+* Github integration
+
+### Digital Ocean
+* You have to pay to deploy

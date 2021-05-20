@@ -12,7 +12,7 @@
 * [Version control](https://github.com/kiara1404/dating_app2021/wiki/Version-Control)    
 * [Text editors](https://github.com/kiara1404/dating_app2021/wiki/Code-editors)    
 * [Command Line](https://github.com/kiara1404/dating_app2021/wiki/Command-Line)    
-* Coding standards]  
+* Coding standards  
 * [Formatters & Linters](https://github.com/kiara1404/dating_app2021/wiki/Formatters-&-Linters)    
 * [Deployment]()       
 

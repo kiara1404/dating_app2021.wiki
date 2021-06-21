@@ -24,10 +24,11 @@ Most of the time this error is not logical, but more often than not, they are sm
 * ***Code standards adherence***   
 Some people might dismiss as a purely aesthatic concern but they would be wrong. Having a consistent coding style is not only beneficial for developers but also for decreasing the cognitive load of reading, understanding and maintaining code. Also, it decreases the chances of bugs and errors. This is why there are linters out there that are specialised in verifying code to coding styles. Some are set with pre-defined rules that you can't change but others are adaptable to the user.
 
-* ***Potential problems**
+* ***Potential problems**   
 Potential problems, also known as code smells, are signs that something might be wrong with your code.
 
 * ***Security checks***
+There are tools out there that can help with security, this is especially important when you're building a web application.
 
 ESlint is one the most known JavaScript linters and is built in most text-editors. 
 > "Preprocess code, use custom parsers, and write your own rules that work alongside ESLint's built-in rules. You can customize ESLint to work exactly the way you need it for your project." (https://eslint.org/, 2020)
@@ -38,3 +39,7 @@ Linters & Formatters need config files to tell them what rules they need to foll
 What is the difference between Code Linters and Formatters. (z.d.). Geraadpleegd op 19 mei 2021, van https://taiyr.me/what-is-the-difference-between-code-linters-and-formatters/    
 
 Project Tech 2021 Lab 3 (z.d) Geraadpleegd op 19 mei 2021 van https://github.com/cmda-bt/pt-course-20-21/blob/main/slides/pt_20-21_lab-3.pdf
+
+Syntax Error Definition. (z.d.). Geraadpleegd op 21 juni 2021, van https://techterms.com/definition/syntax_errorT. (2021, 19 juni).    
+ 
+What Is a Linter? Here’s a Definition and Quick-Start Guide. Geraadpleegd op 21 juni 2021, van https://www.testim.io/blog/what-is-a-linter-heres-a-definition-and-quick-start-guide/

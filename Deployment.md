@@ -39,15 +39,27 @@ It's also crucial that you'll have a local version of the application that you w
 ```
 git clone ....
 ```
+#### Step 4: Define a Procfile
+Use a Procfile, a text file in the root directory of your application, to explicitly declare what command should be executed to start your app.
+```
+web: npm start
+```
+The `web` is important, it declares that this application will be attached to the HTTP routing stack of Heroku. The `start` command is linked to the start script in the package.JSON
 
-#### Step 4: Create an app on Heroku
+#### Step 5: Create a start script in package.JSON
+```
+"scripts": {
+    "start": "node index.js"
+```
+
+#### Step 6: Create an app on Heroku
 When you want to create an app with the following command, it's important that you're sure that you are in the right directory. I work in VScode with a build-in terminal. 
 ```
 $ Heroku create
 ```
 Heroku generates a random name
 
-#### Step 5: Deploy your code
+#### Step 7: Deploy your code
 ```
 git push heroku main
 ```

@@ -48,4 +48,9 @@ When using coding practices, it's important to use these all over your work. The
 Clean code requires maintenance, just like our devices, you want to have the latest updates because it will work optimal. ( in most cases)
 The same is true for your code, if you'll wont review your code, it will get outdated.
 
+### Sources
+Vinken, K. (2014, 28 augustus). Het belang van coding standards. Geraadpleegd op 21 juni 2021, van https://www.dukeandgrace.com/nl/inzichten/artikels/het-belang-van-coding-standards    
+
+Devero, A. (2017, 28 november). 6 Simple Tips on How to Start Writing Clean Code. Alex Devero Blog. https://blog.alexdevero.com/6-simple-tips-writing-clean-code/
+
 

@@ -66,6 +66,8 @@ git push heroku main
 My application is still a work in progress but it's live at : https://fast-peak-37231.herokuapp.com/
 
 ### Sources
-I had issues with deployment and these threads helped met figure it out    
-https://stackoverflow.com/questions/40231329/heroku-node-js-app-crashing    
-https://stackoverflow.com/questions/43728830/heroku-process-exited-with-status-137-node-js-app
+Heroku. (z.d.). Getting Started on Heroku with Node.js | Heroku Dev Center. Geraadpleegd op 21 juni 2021, van https://devcenter.heroku.com/articles/getting-started-with-nodejsHeroku node.js app crashing.    
+
+(2016, 25 oktober). Geraadpleegd op 21 juni 2021, van https://stackoverflow.com/questions/40231329/heroku-node-js-app-crashingHeroku “Process exited with status 137” node.js app.    
+
+(2017, 2 mei). Geraadpleegd op 21 juni 2021, van https://stackoverflow.com/questions/43728830/heroku-process-exited-with-status-137-node-js-app
